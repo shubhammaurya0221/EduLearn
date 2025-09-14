@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduLearn - Contact Us</title>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Contact Us</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- Contact Form -->
+  <main>
+    <h2>Get in Touch</h2>
+    <form action="#" method="post">
+
+      <!-- Full Name -->
+      <label for="fullname">Full Name:</label><br>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+      <br><br>
+
+      <!-- Email -->
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      <br><br>
+
+      <!-- Phone -->
+      <label for="phone">Phone:</label><br>
+      <input type="number" id="phone" name="phone" placeholder="Enter your phone number" required>
+      <br><br>
+
+      <!-- Select Course -->
+      <label for="course">Select Course:</label><br>
+      <select id="course" name="course" required>
+        <option value="">-- Choose a Course --</option>
+        <option value="html">HTML Basics</option>
+        <option value="css">CSS Styling</option>
+        <option value="javascript">JavaScript Essentials</option>
+        <option value="react">React.js Beginner</option>
+      </select>
+      <br><br>
+
+      <!-- Mode of Learning -->
+      <label>Mode of Learning:</label><br>
+      <input type="radio" id="online" name="mode" value="Online" required>
+      <label for="online">Online</label>
+      <input type="radio" id="offline" name="mode" value="Offline">
+      <label for="offline">Offline</label>
+      <br><br>
+
+      <!-- Skills -->
+      <label>Skills (select any):</label><br>
+      <input type="checkbox" id="html" name="skills" value="HTML">
+      <label for="html">HTML</label>
+      <input type="checkbox" id="css" name="skills" value="CSS">
+      <label for="css">CSS</label>
+      <input type="checkbox" id="js" name="skills" value="JavaScript">
+      <label for="js">JavaScript</label>
+      <br><br>
+
+      <!-- Message -->
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here..." required></textarea>
+      <br><br>
+
+      <!-- Submit Button -->
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 EduLearn. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
